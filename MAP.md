@@ -10,6 +10,8 @@ Mọi file/thư mục tạo ra đều đăng ký một dòng ở đây: nó là 
 | `process/bootstrap/` | Khởi tạo dự án mới, chạy một lần |
 | `process/feature/` | Workflow lặp lại cho từng tính năng |
 | `process/open-questions.md` | Quy ước file cần chốt |
+| `process/improvement.md` | Cải tiến factory từ feedback khi sử dụng, vòng mỗi tối |
+| `factory-feedback.md` | (tạo trong từng project) Ghi chú cải tiến factory của project đó |
 | `skills/README.md` | Danh mục skill theo vai; cài vào project khi bắt đầu chạy |
 | `stacks/` | Stack profile: structure/style theo từng tech stack |
 | `templates/` | Mẫu style.md và mẫu artifacts |

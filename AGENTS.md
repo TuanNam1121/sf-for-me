@@ -14,8 +14,10 @@ Factory nằm trải ở gốc repo, không gom vào thư mục ẩn. Ba nhóm n
 - **Phần code dự án**: theo stack profile đã chọn, ví dụ `backend/`,
   `frontend/`.
 
-Khi làm việc, sửa phần hồ sơ và code của dự án; phần factory chỉ sửa khi
-chủ dự án muốn cải tiến chính factory.
+Khi làm việc, sửa phần hồ sơ và code của dự án. Feedback thuộc về quy
+trình/code nói chung (không riêng dự án) là cải tiến của chính factory:
+sửa ngay vào thư mục factory tương ứng và ghi vào `factory-feedback.md`
+theo `process/improvement.md`.
 
 ## Xác định trạng thái dự án trước
 
