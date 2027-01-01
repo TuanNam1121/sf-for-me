@@ -26,7 +26,12 @@ theo `process/improvement.md`.
   kèm đề xuất, cài skill theo `skills/README.md`, chọn stack profile trong
   `stacks/`, tạo `style.md`, dựng dashboard + user CRUD chạy được và dừng
   cho chủ dự án chốt UI/cấu trúc code.
-- **Dự án đã bootstrap xong**: không chạy lại bootstrap. Mỗi yêu cầu tính
+- **Dự án có sẵn, chưa có factory** (đã có code/cấu trúc/quy ước riêng):
+  chạy **adopt** ở `process/adopt/` — khảo sát hiện trạng, cài phần
+  factory cạnh code không ghi đè, lập hồ sơ từ hiện trạng, kiểm chứng
+  nền ở local cho chủ dự án xác nhận. Không refactor code sẵn có chỉ
+  để khớp factory.
+- **Dự án đã bootstrap hoặc adopt xong**: không chạy lại bootstrap/adopt. Mỗi yêu cầu tính
   năng chạy một vòng **workflow tính năng** ở `process/feature/`: BA grill
   từng câu kèm đề xuất cho đến khi đủ, tạo branch riêng, BA viết spec vào
   `spec/` và cập nhật `artifacts/`, dev code, tester test và quay video,

@@ -8,6 +8,7 @@ Mọi file/thư mục tạo ra đều đăng ký một dòng ở đây: nó là 
 | `AGENTS.md` | Điểm vào cho agent: trình tự bắt buộc + luật cứng |
 | `MAP.md` | Bản đồ này |
 | `process/bootstrap/` | Khởi tạo dự án mới, chạy một lần |
+| `process/adopt/` | Đưa factory vào dự án có sẵn, chạy một lần |
 | `process/feature/` | Workflow lặp lại cho từng tính năng |
 | `process/open-questions.md` | Quy ước file cần chốt |
 | `process/improvement.md` | Cải tiến factory từ feedback khi sử dụng, vòng mỗi tối |
