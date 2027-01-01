@@ -18,5 +18,8 @@
 ## Dữ liệu và API liên quan
 <!-- Trỏ tới artifacts: ERD/database, API contract. -->
 
+## Lịch sử thay đổi
+<!-- Mỗi lần sửa tính năng: sửa gì, khi nào, vì sao (bug/thay đổi yêu cầu/cải tiến). -->
+
 ## Điểm còn cần chốt
 <!-- Câu hỏi mở và giả định đang làm theo; chi tiết ở file cần chốt. -->

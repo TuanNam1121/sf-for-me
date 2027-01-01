@@ -30,3 +30,6 @@ rồi tự merge. Agent không bao giờ tự merge.
   theo phương án đã quyết trong lúc chờ chốt với team.
 - Vòng lặp bug dev ↔ tester (giới hạn 3 vòng) và quy tắc conflict khi
   tính năng chạy song song: xem `loops-and-conflicts.md`.
+- Sửa tính năng đã merge vẫn là một vòng tính năng với đầu vào là yêu
+  cầu thay đổi, thêm phân loại, impact analysis và regression test:
+  xem `changes.md`.
