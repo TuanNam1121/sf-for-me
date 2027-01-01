@@ -13,13 +13,14 @@ của dự án cho tới khi sản phẩm hoàn thành và được xác nhận.
 1. **Quy trình cố định** (`process/`, `stacks/`, `skills/`, `templates/`) —
    dùng chung cho mọi dự án, gồm hai workflow tách bạch: **bootstrap**
    (chỉ chạy một lần khi dự án còn mới tinh) và **workflow tính năng**
-   (lặp lại mỗi khi có yêu cầu tính năng: nạp yêu cầu → phân tích/grill →
-   kế hoạch → implement → test/xác nhận). Xem `process/README.md`.
-2. **Artifacts của từng dự án** (`artifacts/`) — toàn bộ hồ sơ requirement
-   của dự án đang chạy: ý tưởng, SRS, SDS, ERD/database, API contract,
-   kế hoạch implement, test plan, hồ sơ xác nhận, file cần chốt.
-   Dự án có sẵn tài liệu thì đẩy vào đây; thiếu phần nào agent grill
-   (phỏng vấn từng câu kèm đề xuất) cho đến khi đủ.
+   (một yêu cầu tính năng một vòng: grill → branch riêng → BA viết spec →
+   dev code → tester test và quay video → BA nghiệm thu video, tạo MR kèm
+   video → chủ dự án review và tự merge). Xem `process/README.md`.
+2. **Hồ sơ của từng dự án** (`artifacts/` và `spec/`) — artifacts là tài
+   liệu tổng (ý tưởng, SRS, SDS, ERD/database, API contract, test plan,
+   hồ sơ xác nhận, file cần chốt) để cả BA, tester, dev cùng dựa vào;
+   `spec/` chứa mô tả từng tính năng/usecase do BA viết cho dev code,
+   tester dựa vào cả hai để viết test case.
 
 ## Bắt đầu một dự án mới
 
@@ -32,9 +33,10 @@ của dự án cho tới khi sản phẩm hoàn thành và được xác nhận.
    (chưa phân quyền).
 4. Chủ dự án xem bản chạy được, chốt UI và cấu trúc code. Chưa đúng thì
    sửa `style.md`/structure rồi dựng lại lát cắt.
-5. Chốt xong, bootstrap kết thúc. Từ đây mỗi tính năng đi qua workflow
-   tính năng: đẩy yêu cầu vào, agent nạp vào artifacts, grill phần thiếu,
-   lập kế hoạch, implement, test và xác nhận.
+5. Chốt xong, bootstrap kết thúc. Từ đây mỗi yêu cầu tính năng chạy một
+   vòng workflow tính năng: grill, branch riêng, BA viết spec, dev code,
+   tester test và quay video, BA nghiệm thu video rồi tạo MR kèm video,
+   chủ dự án review và tự merge.
 
 ## Nguyên tắc
 

@@ -7,7 +7,7 @@ Thư mục này chứa hồ sơ requirement của dự án đang chạy. Khi b�
 2. Agent phân loại, điền vào đúng file artifact theo mẫu
    `../templates/artifacts/`, giữ tài liệu gốc để đối chiếu.
 3. Phần thiếu: agent đánh giá tới mức business rule/edge case rồi grill
-   từng câu kèm đề xuất cho đến khi đủ (xem `../process/feature/02-analysis-and-grill.md`).
+   từng câu kèm đề xuất cho đến khi đủ (xem `../process/feature/01-intake-and-grill.md`).
 4. Câu chưa quyết được nằm ở `can-chot.md` trong thư mục này.
 
 Danh mục artifact chuẩn: `idea.md`, `srs.md`, `sds.md`, `erd-database.md`,

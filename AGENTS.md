@@ -11,15 +11,16 @@ rồi làm đúng trình tự dưới đây. Không tự đoán những gì ph�
   `stacks/`, tạo `style.md`, dựng dashboard + user CRUD chạy được và dừng
   cho chủ dự án chốt UI/cấu trúc code.
 - **Dự án đã bootstrap xong**: không chạy lại bootstrap. Mỗi yêu cầu tính
-  năng đi qua **workflow tính năng** ở `process/feature/`: nạp yêu cầu vào
-  `artifacts/`, phân tích và grill từng câu kèm đề xuất cho đến khi business
-  rule/luồng/exception đủ rõ, lập kế hoạch, implement, test và xác nhận.
+  năng chạy một vòng **workflow tính năng** ở `process/feature/`: BA grill
+  từng câu kèm đề xuất cho đến khi đủ, tạo branch riêng, BA viết spec vào
+  `spec/` và cập nhật `artifacts/`, dev code, tester test và quay video,
+  BA xem video oke mới tạo MR kèm video; chủ dự án review và tự merge.
   Câu chưa quyết được ghi vào file cần chốt (`process/open-questions.md`)
   và làm theo phương án đã quyết.
 
 ## Luật cứng
 
-- Không tự commit, push, deploy khi chủ dự án chưa duyệt.
+- Không tự merge, không commit thẳng branch chính, không deploy khi chủ dự án chưa duyệt.
 - Báo "xong" phải kèm bằng chứng: lệnh đã chạy và kết quả thật.
 - Thiếu thông tin thì grill; không tự bịa business rule, edge case, số liệu.
 - Mỗi file tạo ra phải đăng ký một dòng vào `MAP.md`.

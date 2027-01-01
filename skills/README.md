@@ -6,9 +6,10 @@ Skill liên quan đến phần nào thì làm toàn bộ phần đó.
 
 | Skill | Vai | Dùng ở bước |
 |---|---|---|
-| superpowers | BA: phân tích/khơi gợi yêu cầu, grill, artifacts | Bootstrap phỏng vấn; feature bước 1–2 |
-| ponytail | Code | Bootstrap lát cắt; feature bước 4 |
-| ui-ux-pro-max | Code giao diện/style | Bootstrap lát cắt; feature bước 4 |
+| superpowers | BA: grill, viết spec, cập nhật artifacts, nghiệm thu video | Bootstrap phỏng vấn; feature bước 1–2, 5 |
+| ponytail | Code | Bootstrap lát cắt; feature bước 3 |
+| ui-ux-pro-max | Code giao diện/style | Bootstrap lát cắt; feature bước 3 |
+| webapp-testing | Tester: chạy test giao diện bằng Playwright, quay video chứng minh | Feature bước 4 |
 
 > Bản đầu tiên mới liệt kê tên và vai. Nguồn cài, phiên bản và cách cài
 > theo từng agent sẽ bổ sung khi chốt.

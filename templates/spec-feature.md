@@ -1,0 +1,22 @@
+# Spec — <Tên tính năng/usecase>
+
+> BA viết file này sau khi grill đủ, đặt tại `spec/<tên-tính-năng>.md`.
+> Dev code theo file này; tester viết test case từ file này và artifacts.
+
+## Actor và mục đích
+
+## Luồng chính
+
+## Luồng thay thế
+
+## Exception
+
+## Business rule
+
+## Edge case
+
+## Dữ liệu và API liên quan
+<!-- Trỏ tới artifacts: ERD/database, API contract. -->
+
+## Điểm còn cần chốt
+<!-- Câu hỏi mở và giả định đang làm theo; chi tiết ở file cần chốt. -->
