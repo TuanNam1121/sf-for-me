@@ -18,4 +18,5 @@ Mọi file/thư mục tạo ra đều đăng ký một dòng ở đây: nó là 
 | `templates/` | Mẫu style.md và mẫu artifacts |
 | `artifacts/` | Tài liệu tổng của dự án: BA/tester/dev cùng dựa vào |
 | `spec/` | Mô tả từng tính năng/usecase do BA viết, kèm bảng tổng trạng thái |
+| `evidence/` | (tạo trong từng project) Video chứng minh tính năng theo từng MR |
 | `style.md` | (tạo khi khởi động dự án) Style UI đã chốt của dự án |
