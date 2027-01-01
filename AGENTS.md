@@ -3,6 +3,20 @@
 Bạn là agent vận hành software factory này cho chủ dự án. Đọc file này trước,
 rồi làm đúng trình tự dưới đây. Không tự đoán những gì phải hỏi.
 
+## Cấu trúc gốc repo
+
+Factory nằm trải ở gốc repo, không gom vào thư mục ẩn. Ba nhóm nằm cạnh nhau:
+
+- **Phần factory** (dùng chung mọi dự án): `process/`, `stacks/`,
+  `skills/`, `templates/`, cùng `AGENTS.md` và `MAP.md`.
+- **Phần hồ sơ dự án** (riêng từng dự án): `spec/`, `artifacts/`,
+  `style.md`.
+- **Phần code dự án**: theo stack profile đã chọn, ví dụ `backend/`,
+  `frontend/`.
+
+Khi làm việc, sửa phần hồ sơ và code của dự án; phần factory chỉ sửa khi
+chủ dự án muốn cải tiến chính factory.
+
 ## Xác định trạng thái dự án trước
 
 - **Dự án còn mới tinh** (chưa có stack/`style.md`/lát cắt đầu tiên):
