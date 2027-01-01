@@ -7,6 +7,8 @@
 - Chạy test trên branch tính năng: giao diện bằng Playwright qua
   webapp-testing, backend/API bằng lệnh test của stack profile.
 - Thấy bug thì trả lại dev sửa trên cùng branch, test lại; lặp đến khi
-  pass hết. Người code không tự chấm bài của mình.
+  pass hết, theo quy tắc vòng lặp ở `loops-and-conflicts.md` (bug kèm
+  bằng chứng, phân loại trước khi sửa, tối đa 3 vòng cho cùng một bug).
+  Người code không tự chấm bài của mình.
 - Pass hết thì quay **video tính năng đang chạy** làm bằng chứng chuyển
   cho BA nghiệm thu ở bước 5.

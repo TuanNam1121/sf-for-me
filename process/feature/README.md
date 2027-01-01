@@ -28,3 +28,5 @@ rồi tự merge. Agent không bao giờ tự merge.
   liên quan, không để hai nơi lệch nhau.
 - Câu chưa quyết được nằm ở file cần chốt (`../open-questions.md`), làm
   theo phương án đã quyết trong lúc chờ chốt với team.
+- Vòng lặp bug dev ↔ tester (giới hạn 3 vòng) và quy tắc conflict khi
+  tính năng chạy song song: xem `loops-and-conflicts.md`.
