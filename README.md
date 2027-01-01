@@ -11,9 +11,10 @@ của dự án cho tới khi sản phẩm hoàn thành và được xác nhận.
 ## Hai phần của repo
 
 1. **Quy trình cố định** (`process/`, `stacks/`, `skills/`, `templates/`) —
-   dùng chung cho mọi dự án: lên ý tưởng → phân tích yêu cầu → kế hoạch
-   implement → kế hoạch test/test case → cách xác nhận. Mỗi bước có cách
-   làm riêng, xem `process/README.md`.
+   dùng chung cho mọi dự án, gồm hai workflow tách bạch: **bootstrap**
+   (chỉ chạy một lần khi dự án còn mới tinh) và **workflow tính năng**
+   (lặp lại mỗi khi có yêu cầu tính năng: nạp yêu cầu → phân tích/grill →
+   kế hoạch → implement → test/xác nhận). Xem `process/README.md`.
 2. **Artifacts của từng dự án** (`artifacts/`) — toàn bộ hồ sơ requirement
    của dự án đang chạy: ý tưởng, SRS, SDS, ERD/database, API contract,
    kế hoạch implement, test plan, hồ sơ xác nhận, file cần chốt.
@@ -31,8 +32,9 @@ của dự án cho tới khi sản phẩm hoàn thành và được xác nhận.
    (chưa phân quyền).
 4. Chủ dự án xem bản chạy được, chốt UI và cấu trúc code. Chưa đúng thì
    sửa `style.md`/structure rồi dựng lại lát cắt.
-5. Chốt xong mới sang artifacts: nạp tài liệu có sẵn, grill phần thiếu,
-   rồi implement các tính năng còn lại theo quy trình.
+5. Chốt xong, bootstrap kết thúc. Từ đây mỗi tính năng đi qua workflow
+   tính năng: đẩy yêu cầu vào, agent nạp vào artifacts, grill phần thiếu,
+   lập kế hoạch, implement, test và xác nhận.
 
 ## Nguyên tắc
 

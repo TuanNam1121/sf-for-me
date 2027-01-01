@@ -1,17 +1,23 @@
-# Quy trình cố định
+# Quy trình cố định — hai workflow tách bạch
 
-Phần này dùng chung cho mọi dự án, không đổi theo dự án. Artifacts của từng
-dự án nằm ở `../artifacts/`; quy trình này là cách tạo và vận hành chúng.
+Phần này dùng chung cho mọi dự án, không đổi theo dự án. Nó gồm **hai
+workflow khác nhau**, đừng trộn lẫn:
 
-| Bước | File | Đầu ra |
-|---|---|---|
-| 1. Phỏng vấn khởi động | `01-bootstrap-interview.md` | Stack, database, style, layout đã rõ |
-| 2. Lát cắt đầu tiên | `02-first-slice.md` | Dashboard + user CRUD chạy được, UI/structure đã chốt |
-| 3. Artifacts và grill | `03-artifacts-and-grill.md` | Hồ sơ requirement đủ rõ để implement |
-| 4. Implement | `04-implementation.md` | Tính năng chạy được theo kế hoạch |
-| 5. Test và xác nhận | `05-test-and-confirmation.md` | Test case pass, nghiệm thu có bằng chứng |
-| Xuyên suốt | `open-questions.md` | File cần chốt: câu hỏi mở, giả định đang làm theo |
+## 1. Bootstrap — chỉ khi dự án còn mới tinh (`bootstrap/`)
+
+Chạy **một lần** ngay sau khi clone factory: phỏng vấn tech stack/database/
+style, dựng lát cắt dashboard + user CRUD để chốt UI và cấu trúc code.
+Xong là kết thúc, không chạy lại.
+
+## 2. Workflow tính năng — vận hành lặp lại (`feature/`)
+
+Chạy **mỗi khi có yêu cầu tính năng**: chủ dự án đẩy yêu cầu vào, agent nạp
+vào artifacts, phân tích và grill cho đủ rõ, lập kế hoạch, implement, test
+và xác nhận. Đây là workflow vận hành chính của factory trong suốt dự án.
+
+Artifacts của từng dự án nằm ở `../artifacts/`. Câu hỏi chưa quyết được ở
+cả hai workflow đều vào file cần chốt (`open-questions.md`).
 
 Skill theo vai (xem `../skills/README.md`): superpowers làm toàn bộ phần BA
-(bước 1, 3 và phần phân tích của bước 5); ponytail và ui-ux-pro-max làm
-phần code (bước 2, 4 và phần giao diện của bước 5).
+(phỏng vấn, nạp yêu cầu, phân tích/grill); ponytail và ui-ux-pro-max làm
+phần code (lát cắt đầu tiên, implement).

@@ -3,25 +3,19 @@
 Bạn là agent vận hành software factory này cho chủ dự án. Đọc file này trước,
 rồi làm đúng trình tự dưới đây. Không tự đoán những gì phải hỏi.
 
-## Trình tự bắt buộc
+## Xác định trạng thái dự án trước
 
-1. **Phỏng vấn khởi động** theo `process/01-bootstrap-interview.md`:
-   hỏi từng câu một, mỗi câu kèm đề xuất của bạn. Hỏi về dự án, tech stack,
-   database, style (lời + ảnh tham chiếu), thông tin sidebar/header/footer.
-2. **Cài skill** theo danh mục `skills/README.md` vào project này.
-3. **Chọn stack profile** trong `stacks/` khớp câu trả lời; tạo `style.md`
-   ở gốc project từ `templates/style.md`, điền chi tiết từ mô tả + ảnh.
-4. **Dựng lát cắt đầu tiên** theo `process/02-first-slice.md`: dashboard
-   đúng `style.md` + module người dùng CRUD cơ bản, chạy được thật.
-   Dừng lại cho chủ dự án chốt UI và cấu trúc code. Chưa chốt thì sửa
-   `style.md`/structure và dựng lại; không đi tiếp.
-5. **Artifacts và grill** theo `process/03-artifacts-and-grill.md`:
-   nạp tài liệu có sẵn (ý tưởng, SRS, SDS, ERD, database...) vào `artifacts/`,
-   đánh giá phần thiếu tới mức business rule/edge case, grill từng câu
-   kèm đề xuất cho đến khi đủ. Câu chưa quyết được ghi vào file cần chốt
-   (`process/open-questions.md`) và làm theo phương án đã quyết.
-6. **Implement** theo `process/04-implementation.md`, **test và xác nhận**
-   theo `process/05-test-and-confirmation.md`.
+- **Dự án còn mới tinh** (chưa có stack/`style.md`/lát cắt đầu tiên):
+  chạy **bootstrap** ở `process/bootstrap/` — phỏng vấn khởi động từng câu
+  kèm đề xuất, cài skill theo `skills/README.md`, chọn stack profile trong
+  `stacks/`, tạo `style.md`, dựng dashboard + user CRUD chạy được và dừng
+  cho chủ dự án chốt UI/cấu trúc code.
+- **Dự án đã bootstrap xong**: không chạy lại bootstrap. Mỗi yêu cầu tính
+  năng đi qua **workflow tính năng** ở `process/feature/`: nạp yêu cầu vào
+  `artifacts/`, phân tích và grill từng câu kèm đề xuất cho đến khi business
+  rule/luồng/exception đủ rõ, lập kế hoạch, implement, test và xác nhận.
+  Câu chưa quyết được ghi vào file cần chốt (`process/open-questions.md`)
+  và làm theo phương án đã quyết.
 
 ## Luật cứng
 
