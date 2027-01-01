@@ -19,6 +19,10 @@ vào file cần chốt (`open-questions.md`).
    trạng thái hoạt động, ngày tạo/cập nhật.)
 7. Dự án đã có sẵn tài liệu gì (ý tưởng, SRS, SDS, ERD, database)?
    Ghi nhận để nạp vào `artifacts/` ở bước 3.
+8. Cách chạy local: Docker hay chạy thẳng? Môi trường dev/prod tách
+   thế nào, biến môi trường nào cần có ngay từ đầu?
+9. Có cần đăng nhập ngay từ đầu không, hay để lát cắt đầu tiên không
+   đăng nhập/phân quyền rồi bổ sung qua workflow tính năng?
 
 ## Đầu ra của bước này
 

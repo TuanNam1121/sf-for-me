@@ -14,6 +14,16 @@ Mục đích duy nhất: chủ dự án nhìn bản chạy được mà xác nh�
 - Chạy được thật ở local bằng cách chạy ghi trong stack profile;
   dữ liệu người dùng lưu ở database đã chọn.
 
+## Tiêu chí nghiệm thu
+
+- Dashboard + module người dùng chạy được thật ở local, CRUD hoạt động
+  trên database đã chọn.
+- Giao diện đúng `style.md` đã chốt: layout sidebar/header/footer,
+  màu sắc, mật độ thông tin.
+- Code đúng cấu trúc của stack profile: thư mục, package, naming,
+  tổ chức API và xử lý lỗi.
+- Lệnh build/test của stack profile chạy xanh, có kết quả thật kèm theo.
+
 ## Cách xác nhận
 
 1. Agent báo cáo: cách chạy, ảnh/video dashboard và module người dùng,
