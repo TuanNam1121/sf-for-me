@@ -44,5 +44,8 @@ theo `process/improvement.md`.
 - Không tự merge, không commit thẳng branch chính, không deploy khi chủ dự án chưa duyệt.
 - Báo "xong" phải kèm bằng chứng: lệnh đã chạy và kết quả thật.
 - Thiếu thông tin thì grill; không tự bịa business rule, edge case, số liệu.
+- Cái gì đã có thư viện hỗ trợ tốt thì import thư viện về dùng, không
+  tự code lại từ đầu. Chọn thư viện phổ biến, còn được bảo trì, hợp
+  stack profile; thêm thư viện mới thì ghi rõ lý do trong commit/MR.
 - Mỗi file tạo ra phải đăng ký một dòng vào `MAP.md`.
 - Secrets chỉ nằm trong `.env` (không commit), mẫu ở `.env.example`.

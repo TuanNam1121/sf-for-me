@@ -16,6 +16,17 @@ frontend/  React + TypeScript
 docker-compose.yml
 ```
 
+## Mặc định công nghệ
+
+Bootstrap chỉ hỏi khi chủ dự án muốn khác mặc định:
+
+- Backend: Java 21, Spring Boot 3.x, Maven. Database quan hệ dùng
+  Spring Data JPA + Flyway migration; MongoDB dùng Spring Data MongoDB.
+  Test: JUnit 5 + Mockito.
+- Frontend: React + TypeScript + Vite, Tailwind CSS, gọi API qua lớp
+  `services/` riêng. Test: Vitest.
+- Có thư viện hỗ trợ tốt thì import về dùng, không tự code lại.
+
 ## Quy ước
 
 - Đặt tên theo chuẩn của từng ngôn ngữ/framework; một file một trách nhiệm.

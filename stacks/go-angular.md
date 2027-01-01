@@ -16,6 +16,17 @@ frontend/  Angular + TypeScript
 docker-compose.yml
 ```
 
+## Mặc định công nghệ
+
+Bootstrap chỉ hỏi khi chủ dự án muốn khác mặc định:
+
+- Backend: Go bản mới nhất, router dùng thư viện chuẩn `net/http`
+  trước, chỉ thêm framework khi dự án thật sự cần. Truy cập database
+  bằng sqlc hoặc GORM tùy loại database. Test: `go test`.
+- Frontend: Angular bản mới nhất ổn định + TypeScript, Tailwind CSS,
+  gọi API qua lớp `services/` riêng. Test: test mặc định của Angular.
+- Có thư viện hỗ trợ tốt thì import về dùng, không tự code lại.
+
 ## Quy ước
 
 - Đặt tên theo chuẩn của từng ngôn ngữ/framework; một file một trách nhiệm.

@@ -16,6 +16,17 @@ frontend/  React + TypeScript
 docker-compose.yml
 ```
 
+## Mặc định công nghệ
+
+Bootstrap chỉ hỏi khi chủ dự án muốn khác mặc định:
+
+- Backend: Go bản mới nhất, router dùng thư viện chuẩn `net/http`
+  trước, chỉ thêm framework khi dự án thật sự cần. Truy cập database
+  bằng sqlc hoặc GORM tùy loại database. Test: `go test`.
+- Frontend: React + TypeScript + Vite, Tailwind CSS, gọi API qua lớp
+  `services/` riêng. Test: Vitest.
+- Có thư viện hỗ trợ tốt thì import về dùng, không tự code lại.
+
 ## Quy ước
 
 - Đặt tên theo chuẩn của từng ngôn ngữ/framework; một file một trách nhiệm.
