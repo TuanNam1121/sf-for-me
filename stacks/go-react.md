@@ -1,0 +1,34 @@
+# Stack profile — Go + React
+
+> Bản đầu tiên: structure khởi điểm, sẽ chốt dần qua sử dụng thật.
+> Database không gắn cứng vào profile; hỏi chủ dự án ở phỏng vấn khởi động.
+
+## Cấu trúc thư mục
+
+```text
+backend/   Go
+  cmd/server/        điểm vào
+  internal/
+    handler/  service/  repository/  model/  config/
+frontend/  React + TypeScript
+  src/
+    pages/  components/  layouts/  services/  hooks/  types/  styles/
+docker-compose.yml
+```
+
+## Quy ước
+
+- Đặt tên theo chuẩn của từng ngôn ngữ/framework; một file một trách nhiệm.
+- API tổ chức theo resource; lỗi trả về một format thống nhất
+  (mã lỗi, thông điệp, chi tiết nếu có), xử lý tập trung một chỗ.
+- Giao diện bám `style.md` của dự án; layout sidebar/header/footer
+  là component dùng chung, không lặp lại ở từng trang.
+- Secrets chỉ trong `.env`, mẫu ở `.env.example`.
+
+## Chạy local
+
+Backend: `go run ./cmd/server`. Frontend: `npm install && npm run dev`. Database chạy bằng Docker Compose nếu đã thống nhất ở phỏng vấn.
+
+## Build / test
+
+Backend: `go test ./...`. Frontend: `npm run build` và test của project nếu có.
