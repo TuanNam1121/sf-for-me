@@ -2,7 +2,9 @@
 
 - Tester (skill webapp-testing) dựa vào **artifacts + spec** viết test
   case cho tính năng: luồng chính, luồng thay thế, exception, từng
-  business rule và edge case. Test case và kết quả ghi vào
+  business rule và edge case. Mỗi test case có mã `TC-<MODULE>-<số>`
+  và ghi mã tính năng `F-<MODULE>-<số>` mà nó kiểm chứng, để truy vết
+  và lọc đúng test khi chạy regression. Test case và kết quả ghi vào
   `../../artifacts/test-plan.md` của dự án.
 - Chạy test trên branch tính năng: giao diện bằng Playwright qua
   webapp-testing, backend/API bằng lệnh test của stack profile.

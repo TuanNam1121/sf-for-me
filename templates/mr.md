@@ -1,4 +1,4 @@
-# Mẫu MR — <tên tính năng>
+# Mẫu MR — [F-<MODULE>-<số>] <tên tính năng>
 
 Video chứng minh lưu tại `evidence/<tên-tính-năng>/` trong repo kèm
 ngày quay, hoặc đính kèm trực tiếp vào MR nếu nền tảng cho phép.
