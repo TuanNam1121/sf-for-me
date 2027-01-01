@@ -8,7 +8,7 @@
 ```text
 backend/   Spring Boot (Java)
   src/main/java/<package>/
-    controller/  service/  repository/  entity/  dto/  config/  exception/
+    controller/  service/ (interface) + service/impl/  repository/  entity/  dto/  config/  exception/
   src/test/java/<package>/
 frontend/  Angular + TypeScript
   src/app/
@@ -20,7 +20,7 @@ docker-compose.yml
 
 Bootstrap chỉ hỏi khi chủ dự án muốn khác mặc định:
 
-- Backend: Java 21, Spring Boot 3.x, Maven. Database quan hệ dùng
+- Backend: Java 21, Spring Boot 3.x, Maven, Lombok giảm boilerplate (getter/setter/constructor). Database quan hệ dùng
   Spring Data JPA + Flyway migration; MongoDB dùng Spring Data MongoDB.
   Test: JUnit 5 + Mockito.
 - Frontend: Angular bản mới nhất ổn định + TypeScript, Tailwind CSS,
@@ -29,9 +29,11 @@ Bootstrap chỉ hỏi khi chủ dự án muốn khác mặc định:
 
 ## Quy ước
 
+- Service tách interface + implementation: `service/` chứa interface, `service/impl/` chứa impl; inject qua interface, không inject thẳng impl.
 - Đặt tên theo chuẩn của từng ngôn ngữ/framework; một file một trách nhiệm.
 - API tổ chức theo resource; lỗi trả về một format thống nhất
   (mã lỗi, thông điệp, chi tiết nếu có), xử lý tập trung một chỗ.
+- Mọi thành phần tương tác của từng module (thanh search, bộ lọc, nút thao tác CRUD, bảng, phân trang) nằm hoàn toàn trong vùng content chính, không đặt lên header/sidebar/footer; shell chỉ làm điều hướng dùng chung.
 - Giao diện bám `style.md` của dự án; layout sidebar/header/footer
   là component dùng chung, không lặp lại ở từng trang.
 - Secrets chỉ trong `.env`, mẫu ở `.env.example`.

@@ -21,7 +21,7 @@
 
 ## Layout dashboard
 - Sidebar: mục nào, trạng thái active/hover, thu gọn được không:
-- Header: chứa gì (tiêu đề trang, tìm kiếm, thông tin người dùng...):
+- Header: chứa gì (tiêu đề trang, thông tin người dùng...). Thanh search/bộ lọc/nút thao tác của từng module không đặt ở header, nằm trong vùng content chính cùng bảng dữ liệu và phân trang:
 - Footer: chứa gì:
 
 ## Component
@@ -29,4 +29,5 @@
 - Trạng thái hover/active/disabled, loading, rỗng, lỗi:
 
 ## Cấm kỵ
+- Không hiển thị thông tin kỹ thuật nội bộ lên UI: tên database/bảng, tên stack/framework, thuật ngữ triển khai. Text giao diện chỉ dùng ngôn ngữ nghiệp vụ của người dùng cuối.
 - Những điều không được làm về style:
