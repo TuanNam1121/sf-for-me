@@ -16,6 +16,8 @@ Mọi file/thư mục tạo ra đều đăng ký một dòng ở đây: nó là 
 | `skills/README.md` | Danh mục skill theo vai; cài vào project khi bắt đầu chạy |
 | `stacks/` | Stack profile: structure/style theo từng tech stack |
 | `templates/` | Mẫu style.md và mẫu artifacts |
+| `templates/entry-agents.md` | Entry tối thiểu đặt ở gốc repo chỉ chứa code, trỏ về factory |
+| `templates/run-state.md` | Checklist trạng thái một vòng workflow tính năng |
 | `artifacts/` | Tài liệu tổng của dự án: BA/tester/dev cùng dựa vào |
 | `spec/` | Mô tả từng tính năng/usecase do BA viết, kèm bảng tổng trạng thái |
 | Video chứng minh | Agent upload lên Google Drive của chủ dự án, link đính kèm trong PR/MR; không commit vào repo |

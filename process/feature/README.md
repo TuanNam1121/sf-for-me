@@ -3,6 +3,12 @@
 Workflow vận hành chính của factory sau bootstrap. Chủ dự án đẩy **một yêu
 cầu tính năng** vào thì chạy một vòng; không gộp nhiều tính năng một vòng.
 
+Bắt đầu vòng thì tạo file trạng thái theo `../../templates/run-state.md`
+cạnh spec của usecase và cập nhật checklist sau mỗi bước. Trước khi code
+phải báo được đang ở bước nào, branch nào, spec nào; chưa đủ thì dừng.
+Chỉ nói hoàn thành khi test pass có bằng chứng, video đã upload Google
+Drive và PR/MR đã tự tạo kèm link video + spec.
+
 ## Trình tự một vòng
 
 | Bước | File | Vai | Đầu ra |

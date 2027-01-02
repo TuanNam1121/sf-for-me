@@ -14,6 +14,11 @@ Factory nằm trải ở gốc repo, không gom vào thư mục ẩn. Ba nhóm n
 - **Phần code dự án**: theo stack profile đã chọn, ví dụ `backend/`,
   `frontend/`.
 
+Nếu repo dự án chỉ chứa code và hồ sơ factory nằm ngoài repo, gốc repo
+code vẫn phải có `AGENTS.md` entry tối thiểu theo
+`templates/entry-agents.md` trỏ về factory — đó là thư mục agent mở ra
+làm workspace, không có entry ở đó thì agent không nhìn thấy workflow.
+
 Khi làm việc, sửa phần hồ sơ và code của dự án. Feedback thuộc về quy
 trình/code nói chung (không riêng dự án) là cải tiến của chính factory:
 sửa ngay vào thư mục factory tương ứng và ghi vào `factory-feedback.md`
@@ -38,6 +43,20 @@ theo `process/improvement.md`.
   BA xem video oke mới tạo MR kèm video; chủ dự án review và tự merge.
   Câu chưa quyết được ghi vào file cần chốt (`process/open-questions.md`)
   và làm theo phương án đã quyết.
+
+## Cổng chặn workflow
+
+- Một yêu cầu tính năng = một vòng workflow cho một usecase hành động.
+  Không code ngoài workflow khi chủ dự án chưa nói rõ là việc lẻ.
+- Trước khi viết dòng code đầu tiên, báo rõ: đang ở bước nào của vòng,
+  branch nào, file spec nào. Chưa grill đủ, chưa có spec, chưa có
+  branch riêng thì **dừng, không code** — quay lại bước còn thiếu.
+- Mỗi vòng có một file trạng thái theo `templates/run-state.md` đặt
+  cạnh spec; cập nhật checklist sau mỗi bước. Mở lại phiên làm việc
+  thì đọc file trạng thái trước, không dựa vào trí nhớ hội thoại.
+- Chỉ được nói "hoàn thành" khi đủ cả: test pass có bằng chứng, video
+  chứng minh đã upload Google Drive, PR/MR đã tự tạo kèm link video và
+  spec. Thiếu một thứ là chưa xong; báo rõ còn thiếu gì thay vì báo xong.
 
 ## Luật cứng
 
