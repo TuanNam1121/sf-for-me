@@ -6,9 +6,9 @@
    quyết conflict theo `loops-and-conflicts.md`; conflict chạm code/spec
    thì test lại và quay lại video.
 3. BA thấy oke mới **tự tạo PR/MR trực tiếp** (qua CLI/plugin/trình duyệt) từ branch tính năng về branch chính theo mẫu
-   `../../templates/mr.md`: tính năng và link spec, video chứng minh
-   (lưu tại `evidence/<tên-tính-năng>/` kèm ngày quay, hoặc đính kèm
-   trực tiếp vào MR; MR luôn chứa link video), test case và kết quả,
+   `../../templates/mr.md`: tính năng và link spec, link video chứng
+   minh trên Google Drive (agent tự upload ở bước 4 và đính kèm link
+   vào PR/MR để chủ dự án bấm xem ngay), test case và kết quả,
    artifacts đã cập nhật, cần chốt còn mở, thư viện mới và lý do,
    rủi ro/phần chưa làm. Không chỉ push branch rồi gửi link tạo PR kèm nội dung mẫu để chủ dự án tự tạo; tạo xong mới gửi link PR/MR đã tạo cho chủ dự án duyệt và merge từ xa.
 4. Chủ dự án xem video, kiểm tra lại code trên MR. Oke rồi **chủ dự án

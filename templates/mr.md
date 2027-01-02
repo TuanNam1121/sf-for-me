@@ -1,8 +1,8 @@
 # Mẫu MR — [F-<MODULE>-<số>] <tên tính năng>
 
-Video chứng minh lưu tại `evidence/<tên-tính-năng>/` trong repo kèm
-ngày quay, hoặc đính kèm trực tiếp vào MR nếu nền tảng cho phép.
-MR luôn chứa link tới video.
+Video chứng minh do agent tự upload lên Google Drive của chủ dự án;
+PR/MR luôn đính kèm link Drive để chủ dự án bấm xem ngay. Không commit
+file video vào repo.
 
 ## Tính năng
 
@@ -11,7 +11,7 @@ MR luôn chứa link tới video.
 
 ## Video chứng minh
 
-- <link video, ngày quay>
+- <link Google Drive, ngày quay>
 
 ## Test
 

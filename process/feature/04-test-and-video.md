@@ -13,4 +13,7 @@
   bằng chứng, phân loại trước khi sửa, tối đa 3 vòng cho cùng một bug).
   Người code không tự chấm bài của mình.
 - Pass hết thì quay **video tính năng đang chạy** làm bằng chứng chuyển
-  cho BA nghiệm thu ở bước 5.
+  cho BA nghiệm thu ở bước 5. Agent tự **upload video lên Google Drive**
+  của chủ dự án và lấy link chia sẻ để đính kèm vào PR/MR; không commit
+  file video vào repo. Link phải mở xem được bởi chủ dự án (kiểm tra lại
+  sau khi upload), đặt tên file theo mã + tên usecase và ngày quay.
